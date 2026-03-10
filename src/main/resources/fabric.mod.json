@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "landers_dream",
+	"version": "${version}",
+	"name": "Lander's Dream",
+	"description": "A cool utilities mod",
+	"authors": [
+		"Hesham Can't Fly"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/landers_dream/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.hesham_cant_fly.landers_dream.LandersDream"
+		],
+		"client": [
+			"com.hesham_cant_fly.landers_dream.LandersDreamClient"
+		],
+		"fabric-datagen": [
+			"com.hesham_cant_fly.landers_dream.datagen.LandersDreamDataGenerator"
+		]
+	},
+	"mixins": [
+		"landers-dream.mixins.json",
+		{
+			"config": "landers-dream.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

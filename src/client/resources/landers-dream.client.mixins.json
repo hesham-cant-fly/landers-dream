@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.hesham_cant_fly.landers_dream.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ExampleClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

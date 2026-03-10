@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "minecraft:diamond",
+    "G": "minecraft:gold_ingot",
+    "I": "minecraft:iron_ingot",
+    "P": "minecraft:iron_pickaxe"
+  },
+  "pattern": [
+    "IDI",
+    " P ",
+    "GGG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "landers_dream:prospectors_pickaxe"
+  }
+}

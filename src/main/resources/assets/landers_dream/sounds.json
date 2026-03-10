@@ -1,0 +1,6 @@
+{
+	"parry": {
+		"subtitle": "sound.landers_dream.parry",
+		"sounds": ["landers_dream:parry"]
+	}
+}

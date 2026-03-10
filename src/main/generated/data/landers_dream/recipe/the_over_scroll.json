@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "landers_dream:empty_scroll",
+    "D": "minecraft:dirt",
+    "S": "minecraft:cobblestone"
+  },
+  "pattern": [
+    "DDD",
+    "D#S",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "landers_dream:the_over_scroll"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "enchantment.landers_dream.fetching": "Fetching",
+  "enchantment.landers_dream.frenzy": "Frenzy",
+  "item.landers_dream.doom_slayer": "Doom Slayer",
+  "item.landers_dream.empty_scroll": "Empty Scroll",
+  "item.landers_dream.lumberjack_axe": "Lumberjack Axe",
+  "item.landers_dream.prospectors_pickaxe": "Prospector's Pickaxe",
+  "item.landers_dream.recall_scroll": "Recall Scroll",
+  "item.landers_dream.recovery_scroll": "Recovery Scroll",
+  "item.landers_dream.scroll_of_doom": "Scroll Of Doom",
+  "item.landers_dream.slapan": "Slapan",
+  "item.landers_dream.the_end_scroll": "The End Scroll",
+  "item.landers_dream.the_over_scroll": "The Over Scroll",
+  "item.landers_dream.the_snitcher": "The Snitcher",
+  "itemgroup.landers_dream.custom_creative_tab": "Lander's Dream"
+}

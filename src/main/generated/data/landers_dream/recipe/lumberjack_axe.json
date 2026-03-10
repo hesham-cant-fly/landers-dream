@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:stone_axe",
+    "C": "minecraft:coal",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "III",
+    " A ",
+    "CCC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "landers_dream:lumberjack_axe"
+  }
+}

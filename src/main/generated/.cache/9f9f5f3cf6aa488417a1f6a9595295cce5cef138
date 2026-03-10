@@ -1,0 +1,6 @@
+// 1.21.11	-999999999-01-01T00:00:00	Lander's Dream/Tags for minecraft:item
+1c8895ab1caeb6ecd3cd27f21ddbbb51aa9f585a data/landers_dream/tags/item/not_sweepable.json
+529eaadb470078c4f6a661d77fa8383353d700fc data/landers_dream/tags/item/vein_mining.json
+e846983df959f027db48ad23c9a87259412b56e2 data/minecraft/tags/item/axes.json
+09a4fc8f86f5ff016a45d7da780cf17b7ac0da73 data/minecraft/tags/item/pickaxes.json
+ccdcce40d4c17c0467b8861a3d7affd3c28d1dd2 data/minecraft/tags/item/swords.json

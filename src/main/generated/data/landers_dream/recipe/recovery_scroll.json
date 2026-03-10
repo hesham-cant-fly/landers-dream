@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "landers_dream:empty_scroll",
+    "C": "minecraft:recovery_compass",
+    "E": "minecraft:echo_shard",
+    "S": "#minecraft:skulls"
+  },
+  "pattern": [
+    "ESE",
+    " # ",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "landers_dream:recovery_scroll"
+  }
+}

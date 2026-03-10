@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:iron_block",
+    "P": "minecraft:paper",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SSS",
+    "PIP",
+    "PPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "landers_dream:empty_scroll"
+  }
+}
