@@ -47,8 +47,8 @@ public class Slapan extends Item
 				.stacksTo(1)
 				.rarity(Rarity.EPIC)
 				.sword(SLAPAN_MATERIAL, 3.0F, -3.0F)
-				// .component(DataComponents.USE_COOLDOWN,
-				// 		new UseCooldown(COOLDOWN))
+				.component(DataComponents.USE_COOLDOWN,
+						   new UseCooldown(COOLDOWN))
 				.component(DataComponents.LORE,
 						new ItemLore(
 								List.of(Component.literal("aka. The Feedbacker")))));

@@ -21,6 +21,7 @@ public abstract class LivingEntityMixin
     private boolean IS_BYPASSING = false;
     private boolean IS_ATTACKING = false;
 
+	// TODO: Make the parry flash shows only when the player is holding the Slapan
     @Inject(method = "doHurtTarget", at = @At("HEAD"), cancellable = true)
     private void onDoHurtTarget(
 		final ServerLevel level,
